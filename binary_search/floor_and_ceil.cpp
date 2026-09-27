@@ -11,7 +11,7 @@ pair<int, int> getFloorAndCeil(vector<int> &a, int n, int x) {
 		}
 		else    high=mid-1;
 	}
-	
+
 
 	low=0, high=n-1;
 	if(low > high)    return {floor, ceil};
